@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Just Cook It - Recipes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/recipes.css" />
+</head>
+<body>
+  <main class="recipe-page">
+    <section class="recipe-hero">
+      <img class="recipe-bg" src="images/splash1.png" alt="" aria-hidden="true" />
+      <div class="recipe-overlay"></div>
+
+      <section class="recipe-hub" aria-label="Recipe hub">
+        <header class="hub-header">
+          <div class="hub-header-row">
+            <a href="index.html" class="hub-brand" aria-label="Home">
+              <img src="images/logo.png" alt="Just Cook It" class="hub-brand-logo" />
+            </a>
+
+            <label class="hub-search" for="hub-search-input">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input id="hub-search-input" type="text" placeholder="What would you like to cook?" />
+              <ul id="search-suggestions" class="search-suggestions" aria-label="Search suggestions"></ul>
+            </label>
+
+            <div class="hub-actions">
+              <button type="button" id="theme-toggle" class="hub-btn hub-btn-light">Dark mode</button>
+              <select id="language-toggle" class="hub-language" aria-label="Choose language">
+                <option value="en">EN</option>
+                <option value="tl">TL</option>
+                <option value="es">ES</option>
+              </select>
+              <button type="button" id="login-btn" class="hub-btn hub-btn-light">Log in</button>
+              <button type="button" id="create-btn" class="hub-btn hub-btn-primary">Create free account</button>
+              <button type="button" id="signout-btn" class="hub-btn hub-btn-light is-hidden">Sign out</button>
+            </div>
+          </div>
+
+          <nav class="hub-menu" aria-label="Recipe sections">
+            <a href="#" class="hub-menu-link" data-menu="what-to-cook" data-i18n="menu.whatToCook">What to Cook</a>
+            <a href="#" class="hub-menu-link" data-menu="recipes" data-i18n="menu.recipes">Recipes</a>
+            <a href="#" class="hub-menu-link" data-menu="ingredients" data-i18n="menu.ingredients">Ingredients</a>
+            <a href="#" class="hub-menu-link" data-menu="occasions" data-i18n="menu.occasions">Occasions</a>
+            <a href="#" class="hub-menu-link" data-menu="about" data-i18n="menu.about">About</a>
+          </nav>
+
+        </header>
+
+        <section id="mega-menu" class="mega-menu" aria-label="Menu details">
+          <div class="mega-panel is-open" data-panel="what-to-cook">
+            <div><h4>STAFF PICKS</h4><a href="#">Most Popular</a><a href="#">Soups and Stews</a><a href="#">Easy Side Dishes</a><a href="#">Healthy Weeknight Dinners</a><a href="#">Sheet-Pan Vegetarian Recipes</a></div>
+            <div><h4>FROM OUR NEWSLETTERS</h4><a href="#">The Cooking Newsletter</a><a href="#">Five Weeknight Dishes</a><a href="#">The Veggie</a></div>
+            <div><h4>PERFECT FOR</h4><a href="#">One-Pot Dinners</a><a href="#">Weeknight Chicken</a><a href="#">Quick Pastas</a><a href="#">30 Minute Vegetarian</a><a href="#">Easy Baking</a></div>
+          </div>
+
+          <div class="mega-panel" data-panel="recipes">
+            <div><h4>EVERYDAY RECIPES</h4><a href="#">Easy</a><a href="#">Healthy</a><a href="#">Weeknight</a><a href="#">Pasta</a><a href="#">Quick</a></div>
+            <div><h4>BY MEAL</h4><a href="#">Dinner</a><a href="#">Breakfast</a><a href="#">Lunch</a><a href="#">Desserts</a><a href="#">Appetizers</a><a href="#">Side Dishes</a><a href="#">Drinks</a></div>
+            <div><h4>BY DIET</h4><a href="#">Vegetarian</a><a href="#">Vegan</a><a href="#">Gluten-Free</a><a href="#">Dairy-Free</a></div>
+            <div><h4>BY METHOD</h4><a href="#">Air Fryer</a><a href="#">Instant Pot</a><a href="#">Slow Cooker</a><a href="#">BBQ & Grilling</a><a href="#">Sheet Pan</a><a href="#">Baking</a></div>
+          </div>
+
+          <div class="mega-panel" data-panel="ingredients">
+            <div><h4>MEAT & SEAFOOD</h4><a href="#">Chicken</a><a href="#">Beef</a><a href="#">Pork</a><a href="#">Salmon</a><a href="#">Shrimp</a></div>
+            <div><h4>VEGETABLES & FRUITS</h4><a href="#">Zucchini</a><a href="#">Sweet Potato</a><a href="#">Eggplant</a><a href="#">Cabbage</a><a href="#">Asparagus</a><a href="#">Tomato</a></div>
+            <div><h4>PLANT-BASED PROTEINS</h4><a href="#">Tofu</a><a href="#">Lentil</a><a href="#">Chickpea</a><a href="#">Bean</a></div>
+            <div><h4>RICE, GRAINS, PASTA</h4><a href="#">Pasta</a><a href="#">Noodles</a><a href="#">Rice</a><a href="#">Quinoa</a><a href="#">Bread</a><a href="#">Couscous</a></div>
+          </div>
+
+          <div class="mega-panel" data-panel="occasions">
+            <div><h4>BY UPCOMING HOLIDAY</h4><a href="#">Ramadan</a><a href="#">Lent</a><a href="#">St. Patrick's Day</a><a href="#">Eid al-Fitr</a></div>
+            <div><h4>BY OCCASION</h4><a href="#">Birthdays</a><a href="#">Brunch</a><a href="#">Date Night</a><a href="#">Parties</a><a href="#">Picnics</a></div>
+          </div>
+
+          <div class="mega-panel mega-panel-about" data-panel="about">
+            <div><a href="#">About Us</a><a href="#">The Just Cook IT  </a></div>
+          </div>
+        </section>
+
+        <div class="hub-content">
+
+          <section class="featured-recipe" aria-label="Featured recipe">
+            <div class="featured-left">
+              <h1 id="featured-title">One-Pot Pasta With Ricotta and Lemon</h1>
+              <p id="featured-byline" class="featured-byline">By Ali Slagle</p>
+              <p id="featured-date" class="featured-date">Updated Jan. 14, 2026</p>
+
+              <div class="featured-meta">
+                <p><span>Total Time</span><strong id="featured-time">15 minutes</strong></p>
+                <p><span>Rating</span><strong id="featured-rating">5 stars (18,744)</strong></p>
+                <p><span>Now Showing</span><strong id="featured-index">1 / 5</strong></p>
+              </div>
+
+              <div class="featured-actions">
+                <button type="button" class="save-btn" id="featured-open">Open Details</button>
+              </div>
+            </div>
+
+            <div class="featured-right">
+              <div class="featured-image-frame" id="featured-open-image" role="button" tabindex="0" aria-label="Open featured recipe details">
+                <img src="images/OnePot-Pasta.png" alt="Featured dish" id="featured-image" class="featured-image" />
+              </div>
+              <div class="featured-copy">
+                <p id="featured-description">A creamy one-pot pasta with bright lemon and ricotta, perfect for quick weeknight cooking.</p>
+              </div>
+              <div class="featured-track" id="featured-track">
+                <button type="button" class="featured-chip is-active" data-featured-id="ricotta-lemon">Ricotta Pasta</button>
+                <button type="button" class="featured-chip" data-featured-id="tomato-bean-stew">Tomato Bean Stew</button>
+                <button type="button" class="featured-chip" data-featured-id="marry-me-chicken">Marry Me Chicken</button>
+                <button type="button" class="featured-chip" data-featured-id="sticky-coconut-rice">Sticky Coconut Rice</button>
+                <button type="button" class="featured-chip" data-featured-id="spaghetti-carbonara">Spaghetti Carbonara</button>
+              </div>
+            </div>
+          </section>
+
+          <div class="hub-divider"></div>
+
+          <section class="recipes-grid" aria-label="Recipe list">
+            <article class="recipe-card" data-recipe-id="ricotta-lemon" role="button" tabindex="0" aria-label="Open details for One-Pot Pasta With Ricotta and Lemon">
+              <div class="recipe-image-wrap"><img src="images/OnePot-Pasta.png" alt="One-Pot Pasta With Ricotta and Lemon" class="recipe-image" /><span class="difficulty">EASY</span></div>
+              <h2>One-Pot Pasta With Ricotta and Lemon</h2>
+              <p class="author">Ali Slagle</p>
+              <p class="rating">★★★★★ 18,744</p>
+              <p class="time">15 minutes</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="tomato-bean-stew" role="button" tabindex="0" aria-label="Open details for Roasted Tomato and White Bean Stew">
+              <div class="recipe-image-wrap"><img src="images/ch-tomato-white-bean-stew.png" alt="Roasted Tomato and White Bean Stew" class="recipe-image" /></div>
+              <h2>Roasted Tomato and White Bean Stew</h2>
+              <p class="author">Colu Henry</p>
+              <p class="rating">★★★★★ 14,060</p>
+              <p class="time">30 minutes</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="marry-me-chicken" role="button" tabindex="0" aria-label="Open details for Marry Me Chicken">
+              <div class="recipe-image-wrap"><img src="images/MaryChiciken.png" alt="Marry Me Chicken" class="recipe-image" /></div>
+              <h2>Marry Me Chicken</h2>
+              <p class="author">Naz Deravian</p>
+              <p class="rating">★★★★★ 18,162</p>
+              <p class="time">1 hour</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="sticky-coconut-rice" role="button" tabindex="0" aria-label="Open details for Sticky Coconut Chicken and Rice">
+              <div class="recipe-image-wrap"><img src="images/kc-sticky-coconut-chicken-and-rice.png" alt="Sticky Coconut Chicken and Rice" class="recipe-image" /></div>
+              <h2>Sticky Coconut Chicken and Rice</h2>
+              <p class="author">Kay Chun</p>
+              <p class="rating">★★★★★ 16,375</p>
+              <p class="time">45 minutes</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="turkey-chili" role="button" tabindex="0" aria-label="Open details for Turkey Chili">
+              <div class="recipe-image-wrap"><img src="images/turkychilli.png" alt="Turkey Chili" class="recipe-image" /></div>
+              <h2>Turkey Chili</h2>
+              <p class="author">Pierre Franey</p>
+              <p class="rating">★★★★★ 23,192</p>
+              <p class="time">40 minutes</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="garlic-noodles" role="button" tabindex="0" aria-label="Open details for San Francisco-Style Vietnamese American Garlic Noodles">
+              <div class="recipe-image-wrap"><img src="images/San Francisco-Style Vietnamese American Garlic Noodles.png" alt="San Francisco-Style Vietnamese American Garlic Noodles" class="recipe-image" /></div>
+              <h2>San Francisco-Style Vietnamese American Garlic Noodles</h2>
+              <p class="author">J. Kenji Lopez-Alt</p>
+              <p class="rating">★★★★★ 9,106</p>
+              <p class="time">35 minutes</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="korean-meatballs" role="button" tabindex="0" aria-label="Open details for Korean BBQ-Style Meatballs">
+              <div class="recipe-image-wrap"><img src="images/Korean BBQ-Style Meatballs.png" alt="Korean BBQ-Style Meatballs" class="recipe-image" /><span class="difficulty">EASY</span></div>
+              <h2>Korean BBQ-Style Meatballs</h2>
+              <p class="author">Kay Chun</p>
+              <p class="rating">★★★★★ 13,281</p>
+              <p class="time">40 minutes</p>
+            </article>
+            <article class="recipe-card" data-recipe-id="spaghetti-carbonara" role="button" tabindex="0" aria-label="Open details for Spaghetti Carbonara">
+              <div class="recipe-image-wrap"><img src="images/Spaghetti Carbonara.png" alt="Spaghetti Carbonara" class="recipe-image" /><span class="difficulty">EASY</span></div>
+              <h2>Spaghetti Carbonara</h2>
+              <p class="author">Ian Fisher</p>
+              <p class="rating">★★★★★ 16,281</p>
+              <p class="time">30 minutes</p>
+            </article>
+          </section>
+
+          <section class="results-nav" aria-label="Pagination">
+            <p>1 - 48 of 50 results</p>
+            <div class="pager">
+              <a href="#" class="active">1</a>
+              <a href="#">2</a>
+              <button type="button" aria-label="Next page">›</button>
+            </div>
+          </section>
+
+          <section class="tracker-section" aria-label="My cooking tracker">
+            <h3>My Cooking Tracker</h3>
+            <div class="tracker-grid">
+              <article class="tracker-card">
+                <h4>Favorites (<span id="favorites-count">0</span>)</h4>
+                <ul id="favorites-list" class="tracker-list"></ul>
+              </article>
+              <article class="tracker-card">
+                <h4>To-Do List (<span id="todo-count">0</span>)</h4>
+                <ul id="todo-list" class="tracker-list"></ul>
+              </article>
+              <article class="tracker-card">
+                <h4>Accomplished (<span id="accomplished-count">0</span>)</h4>
+                <ul id="accomplished-list" class="tracker-list"></ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="collections">
+            <h3>More Editors’ Collections</h3>
+            <div class="collections-grid">
+              <article class="collection-card">
+                <div class="collection-collage"><img src="images/OnePot-Pasta.png" alt="Cooking for the Storm" /><img src="images/ch-tomato-white-bean-stew.png" alt="" /><img src="images/turkychilli.png" alt="" /><img src="images/Spaghetti Carbonara.png" alt="" /></div>
+                <h4>Cooking for the Storm</h4>
+                <p>99 recipes</p>
+              </article>
+              <article class="collection-card">
+                <div class="collection-collage"><img src="images/MaryChiciken.png" alt="Ramadan Main Dishes" /><img src="images/kc-sticky-coconut-chicken-and-rice.png" alt="" /><img src="images/Korean BBQ-Style Meatballs.png" alt="" /><img src="images/San Francisco-Style Vietnamese American Garlic Noodles.png" alt="" /></div>
+                <h4>Ramadan Main Dishes</h4>
+                <p>64 recipes</p>
+              </article>
+              <article class="collection-card">
+                <div class="collection-collage"><img src="images/ch-tomato-white-bean-stew.png" alt="Healthy Soups and Stews" /><img src="images/turkychilli.png" alt="" /><img src="images/MaryChiciken.png" alt="" /><img src="images/OnePot-Pasta.png" alt="" /></div>
+                <h4>Healthy Soups and Stews</h4>
+                <p>94 recipes</p>
+              </article>
+              <article class="collection-card">
+                <div class="collection-collage"><img src="images/San Francisco-Style Vietnamese American Garlic Noodles.png" alt="Fish Recipes for Lent" /><img src="images/kc-sticky-coconut-chicken-and-rice.png" alt="" /><img src="images/Korean BBQ-Style Meatballs.png" alt="" /><img src="images/Spaghetti Carbonara.png" alt="" /></div>
+                <h4>Fish Recipes for Lent</h4>
+                <p>63 recipes</p>
+              </article>
+            </div>
+          </section>
+
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="recipe-modal" class="recipe-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Recipe details">
+    <div class="recipe-modal-panel">
+      <button type="button" class="recipe-modal-close" aria-label="Close details">×</button>
+      <img id="modal-image" src="" alt="" class="recipe-modal-image" />
+      <h3 id="modal-title"></h3>
+      <p id="modal-subtitle" class="modal-subtitle"></p>
+      <div class="modal-actions">
+        <button type="button" id="btn-favorite">Fav</button>
+        <button type="button" id="btn-accomplished">Done</button>
+        <button type="button" id="btn-todo">To-Do</button>
+      </div>
+      <div class="modal-stats">
+        <div><span>Prep</span><strong id="modal-prep">10m</strong></div>
+        <div><span>Cook</span><strong id="modal-cook">15m</strong></div>
+        <div><span>Serves</span><strong id="modal-servings">2</strong></div>
+      </div>
+      <div class="modal-details-grid">
+        <section>
+          <h4>Ingredients</h4>
+          <ul id="modal-ingredients" class="modal-list"></ul>
+        </section>
+        <section>
+          <h4>Tools</h4>
+          <ul id="modal-tools" class="modal-list"></ul>
+        </section>
+      </div>
+      <section class="modal-instructions">
+        <h4>Instructions</h4>
+        <ol id="modal-instructions" class="modal-steps"></ol>
+      </section>
+      <section id="modal-lock" class="modal-lock" aria-live="polite">
+        <h4>Create a free account, or log in.</h4>
+        <p>Get limited access to our recipes and unlock all site functions.</p>
+        <button type="button" id="modal-lock-login" class="modal-lock-btn">Log in / Create account</button>
+      </section>
+    </div>
+  </div>
+
+  <div id="auth-modal" class="auth-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Login or create account">
+    <div class="auth-panel">
+      <button type="button" class="auth-close" aria-label="Close auth modal">x</button>
+      <h3>Enter your email address<br />to log in or create an account.</h3>
+      <label for="auth-email">Email address</label>
+      <input id="auth-email" type="email" />
+      <button type="button" id="auth-continue" class="auth-continue">Continue</button>
+      <p class="auth-divider">or</p>
+      <p class="auth-policy">By continuing, you agree to the <a href="terms.html">Terms of Sale</a>, <a href="terms.html">Terms of Service</a>, and <a href="privacy.html">Privacy Policy</a>.</p>
+      <button type="button" class="auth-provider">Continue with Google</button>
+      <button type="button" class="auth-provider">Continue with Apple</button>
+      <a href="#" class="auth-work" data-i18n="auth.sso">Continue with work or school single sign-on ></a>
+    </div>
+  </div>
+
+  <section class="pre-footer">
+    <div class="pre-footer-inner">
+      <div class="newsletter-block">
+        <h4>Get Our Newsletter</h4>
+        <p>Get recipes, tips and special offers delivered straight to your inbox.</p>
+        <form class="newsletter-form" action="#" method="post">
+          <input type="email" placeholder="Enter your Email" aria-label="Email address" />
+          <button type="submit">Sign Up</button>
+        </form>
+      </div>
+
+      <div class="social-block">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <section>
+        <img src="images/logo.png" alt="Just Cook It logo" class="footer-logo" />
+        <h5>About Us</h5>
+        <p>Just Cook It offers recipes, tips and inspiration for better everyday cooking. From easy weeknight dinners to special occasions, our recipes are tested for home cooks at every level.</p>
+      </section>
+      <section>
+        <h5>Learn More</h5>
+        <a href="#">About Us</a>
+        <a href="#">FAQ</a>
+        <a href="#">Food Guide</a>
+        <h5 class="mt">Shop</h5>
+        <a href="#">Gift Subscription</a>
+        <a href="#">Merchandise</a>
+        <a href="#">Send Feedback</a>
+      </section>
+      <section>
+        <h5>Recipes</h5>
+        <a href="#">From Our Newsletters</a>
+        <a href="#">Weeknight</a>
+        <a href="#">Pasta</a>
+        <a href="#">Dinner</a>
+        <a href="#">Healthy</a>
+        <a href="#">Vegetarian</a>
+        <a href="#">Vegan</a>
+      </section>
+    </div>
+    <p class="legal">� 2026 Just Cook It | <a href="terms.html">Terms of Service</a> | <a href="privacy.html">Privacy Policy</a> | <a href="privacy.html">Cookie Policy</a></p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/recipes.js"></script>
+</body>
+</html>
+
+
+
+
+

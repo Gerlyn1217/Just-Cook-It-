@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Just Cook It</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/splash.css" />
+</head>
+<body>
+  <div id="splash-screen" class="splash-screen" aria-label="Splash screen">
+    <div class="splash-stage">
+      <img class="splash-bg-img" src="images/splash1.png" alt="Food splash background" />
+      <div class="splash-logo-layer">
+        <img class="splash-logo-img" src="images/logo.png" alt="Just Cook It logo" />
+      </div>
+    </div>
+  </div>
+
+  <div id="main-content" class="main-content" aria-hidden="true">
+    <main class="post-splash-main">
+      <section class="after-splash-hero">
+        <img class="after-splash-bg" src="images/splash1.png" alt="" aria-hidden="true" />
+        <div class="after-splash-overlay"></div>
+        <div class="after-splash-content">
+          <img src="images/logo.png" alt="Just Cook It" class="after-logo" />
+          <p class="after-text">
+            Just Cook It! is an easy-to-use recipe website that helps you cook delicious meals
+            with simple ingredients and clear step-by-step instructions. It makes cooking fun,
+            easy, and stress-free for everyone.
+          </p>
+          <button class="explore-btn" type="button">Explore</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="entry-auth-modal" class="entry-auth-modal" aria-hidden="true">
+    <div class="entry-auth-backdrop" data-close-auth></div>
+    <div class="entry-auth-panel" role="dialog" aria-modal="true" aria-labelledby="entry-auth-title">
+      <button type="button" class="entry-auth-close" data-close-auth aria-label="Close">x</button>
+      <div id="entry-choice-view">
+        <h2 id="entry-auth-title">Continue to Just Cook It</h2>
+        <p class="entry-auth-copy">Log in or create an account to unlock all features. You can also continue as guest with restrictions.</p>
+        <div class="entry-auth-actions">
+          <button type="button" class="entry-auth-btn is-continue" data-entry-mode="login">Log In</button>
+          <button type="button" class="entry-auth-btn is-provider" data-entry-mode="register">Create Free Account</button>
+        </div>
+        <button type="button" class="entry-auth-work" data-entry-mode="guest">Watch as Guest</button>
+      </div>
+
+      <div id="entry-login-view" class="is-hidden" aria-hidden="true">
+        <h2 id="entry-login-title">Enter your email address<br />to log in or create an account.</h2>
+        <form id="entry-login-form" class="entry-login-form" novalidate>
+          <label for="entry-login-email" class="entry-login-label">Email address</label>
+          <input id="entry-login-email" class="entry-login-input" type="email" autocomplete="email" />
+          <p id="entry-login-error" class="entry-login-error" aria-live="polite"></p>
+          <button type="submit" class="entry-auth-btn is-continue">Continue</button>
+        </form>
+        <div class="entry-login-divider"><span>or</span></div>
+        <div class="entry-auth-actions">
+          <button type="button" class="entry-auth-btn is-provider" data-entry-provider="google">Continue with Google</button>
+          <button type="button" class="entry-auth-btn is-provider" data-entry-provider="apple">Continue with Apple</button>
+        </div>
+        <button type="button" class="entry-auth-work" data-entry-provider="work-school-sso">Continue with work or school single sign-on ></button>
+        <button type="button" class="entry-auth-back-link" id="entry-back-choice">Back</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/splash.js"></script>
+</body>
+</html>
